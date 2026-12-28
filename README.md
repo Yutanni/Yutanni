@@ -29,9 +29,9 @@
 > *A person turns to dust, but a book keeps their name in every reader's mouth.*
 > <br><sub>After "The Immortality of Writers", Papyrus Chester Beatty IV</sub>
 
-I develop plugins for **Paper** servers in **Java**, with a focus on land management, protection and in-game economy.
+I am a developer from **Brazil** and a student at the **Federal University of Southern and Southeastern Pará (Unifesspa)**. I work mainly with **Java**.
 
-I am a student at the **Federal University of Southern and Southeastern Pará (Unifesspa)**, in Brazil.
+My main project is **[TerraliX](https://github.com/Yutanni/TerraliX)**, a plugin for Minecraft servers. It lets players claim and protect their land, sell it, rent it out and put it up for auction. It began as an idea for a better Survival experience and grew into a complete system, with documentation in English and Portuguese.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/eye-light.webp">
