@@ -1,0 +1,38 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/cards.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cards
+  cancel-in-progress: true
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Draw the cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/cards.py "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/cards"
+      # The cards live in a separate branch, rewritten each time, so main keeps a clean history.
+      - name: Publish to the output branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/cards"
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Update cards"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
