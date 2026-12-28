@@ -24,7 +24,7 @@
 
 ---
 
-### Minecraft Plugin Developer
+### Developer
 
 > *A person turns to dust, but a book keeps their name in every reader's mouth.*
 > <br><sub>After "The Immortality of Writers", Papyrus Chester Beatty IV</sub>
@@ -39,7 +39,7 @@ I am a student at the **Federal University of Southern and Southeastern Pará (U
 </picture>
 
 ```text
-◆ Class     →  Plugin Developer
+◆ Class     →  Developer
 ◆ Origin    →  Brazil
 ◆ Temple    →  Unifesspa
 ◆ Build     →  Java / Paper API
