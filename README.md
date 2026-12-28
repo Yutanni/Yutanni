@@ -29,7 +29,7 @@
 > *A person turns to dust, but a book keeps their name in every reader's mouth.*
 > <br><sub>After "The Immortality of Writers", Papyrus Chester Beatty IV</sub>
 
-I am a developer from **Brazil** and a student at the **Federal University of Southern and Southeastern Pará (Unifesspa)**. I work mainly with **Java**.
+I am 19 years old and in my fifth semester of **Information Systems** at the **Federal University of Southern and Southeastern Pará (Unifesspa)**, in **Brazil**. I program in **Java** and **Python**, and I currently work with **Power BI**.
 
 My main project is **[TerraliX](https://github.com/Yutanni/TerraliX)**, a plugin for Minecraft servers. It lets players claim and protect their land, sell it, rent it out and put it up for auction. It began as an idea for a better Survival experience and grew into a complete system, with documentation in English and Portuguese.
 
@@ -41,8 +41,8 @@ My main project is **[TerraliX](https://github.com/Yutanni/TerraliX)**, a plugin
 ```text
 ◆ Class     →  Developer
 ◆ Origin    →  Brazil
-◆ Temple    →  Unifesspa
-◆ Build     →  Java / Paper API
+◆ Temple    →  Information Systems, Unifesspa
+◆ Build     →  Java / Python / Power BI
 ◆ Status    →  Scribe. Refuses to be forgotten.
 ```
 
@@ -55,7 +55,7 @@ My main project is **[TerraliX](https://github.com/Yutanni/TerraliX)**, a plugin
 <div align="center">
 
 <p>
-<img src="assets/tech-java.svg" alt="Java"> <img src="assets/tech-paper.svg" alt="Paper API"> <img src="assets/tech-gradle.svg" alt="Gradle"> <img src="assets/tech-sqlite.svg" alt="SQLite"> <img src="assets/tech-git.svg" alt="Git"> <img src="assets/tech-github.svg" alt="GitHub">
+<img src="assets/tech-java.svg" alt="Java"> <img src="assets/tech-python.svg" alt="Python"> <img src="assets/tech-powerbi.svg" alt="Power BI"> <img src="assets/tech-paper.svg" alt="Paper API"> <img src="assets/tech-gradle.svg" alt="Gradle"> <img src="assets/tech-sqlite.svg" alt="SQLite"> <img src="assets/tech-git.svg" alt="Git"> <img src="assets/tech-github.svg" alt="GitHub">
 </p>
 
 </div>
@@ -88,7 +88,7 @@ My main project is **[TerraliX](https://github.com/Yutanni/TerraliX)**, a plugin
 
 | Course | Status |
 | :-- | :-- |
-| Studies at Unifesspa | In progress |
+| Information Systems, Unifesspa | In progress, 5th semester |
 
 ---
 
