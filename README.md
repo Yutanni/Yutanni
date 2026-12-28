@@ -55,7 +55,7 @@ My main project is **[TerraliX](https://github.com/Yutanni/TerraliX)**, a plugin
 <div align="center">
 
 <p>
-<img src="assets/tech-java.svg" alt="Java"> <img src="assets/tech-python.svg" alt="Python"> <img src="assets/tech-powerbi.svg" alt="Power BI"> <img src="assets/tech-paper.svg" alt="Paper API"> <img src="assets/tech-gradle.svg" alt="Gradle"> <img src="assets/tech-sqlite.svg" alt="SQLite"> <img src="assets/tech-git.svg" alt="Git"> <img src="assets/tech-github.svg" alt="GitHub">
+<img src="assets/tech-java.svg" alt="Java"> <img src="assets/tech-python.svg" alt="Python"> <img src="assets/tech-postgresql.svg" alt="PostgreSQL"> <img src="assets/tech-sqlite.svg" alt="SQLite"> <img src="assets/tech-powerbi.svg" alt="Power BI"> <img src="assets/tech-looker.svg" alt="Looker Studio"> <img src="assets/tech-n8n.svg" alt="n8n"> <img src="assets/tech-automation.svg" alt="Automation"> <img src="assets/tech-llms.svg" alt="LLMs"> <img src="assets/tech-paper.svg" alt="Paper API"> <img src="assets/tech-gradle.svg" alt="Gradle"> <img src="assets/tech-git.svg" alt="Git"> <img src="assets/tech-github.svg" alt="GitHub">
 </p>
 
 </div>
