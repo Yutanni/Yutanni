@@ -107,10 +107,11 @@ def fetch(login, token):
         for week in part["contributionCalendar"]["weeks"]:
             for day in week["contributionDays"]:
                 days[day["date"]] = day["contributionCount"]
-    # the profile repository itself is left out of the numbers about projects
-    repos = [r for r in base["repositories"]["nodes"] if r["name"].lower() != login.lower()]
+    # the profile repository itself counts only for the languages, not for the numbers about projects
+    every = base["repositories"]["nodes"]
+    repos = [r for r in every if r["name"].lower() != login.lower()]
     return {"days": days, "commits": commits, "pulls": base["pullRequests"]["totalCount"],
-            "issues": base["issues"]["totalCount"], "repos": repos}
+            "issues": base["issues"]["totalCount"], "repos": repos, "every": every}
 
 
 def streaks(days, today):
@@ -186,7 +187,7 @@ def annals(data):
 
 def languages(data):
     sizes = {}
-    for repo in data["repos"]:
+    for repo in data["every"]:
         for edge in repo["languages"]["edges"]:
             sizes[edge["node"]["name"]] = sizes.get(edge["node"]["name"], 0) + edge["size"]
     total = sum(sizes.values()) or 1
